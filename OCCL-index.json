@@ -13,6 +13,11 @@
       "path": "Components/AEM/30-8408.json"
     },
     {
+      "manufacturer": "CATL",
+      "partNumber": "VDA355-4S1P",
+      "path": "Components/CATL/VDA355-4S1P.json"
+    },
+    {
       "manufacturer": "CMS",
       "partNumber": "CM200xx",
       "path": "Components/CMS/CM200xx.json"
@@ -118,10 +123,6 @@
     {
       "path": "Components/Bosch/PCE-XL.json",
       "reason": "invalid JSON: Expecting value: line 1 column 1 (char 0)"
-    },
-    {
-      "path": "Components/CATL/VDA355-4S1P.json",
-      "reason": "connector[0] pin[0] 'pin' must be a string, got int"
     }
   ]
 }
