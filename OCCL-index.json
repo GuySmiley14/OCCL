@@ -30,6 +30,12 @@
   ],
   "connectors": [
     {
+      "manufacturer": "IRISO",
+      "partNumber": "IMSA-13065B-2-12A-TR",
+      "svg": "Connectors/IRISO/IMSA-13065B-2-12A-TR.svg",
+      "json": null
+    },
+    {
       "manufacturer": "Molex",
       "partNumber": "5007620481",
       "svg": "Connectors/Molex/5007620481.svg",
@@ -112,6 +118,10 @@
     {
       "path": "Components/Bosch/PCE-XL.json",
       "reason": "invalid JSON: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "path": "Components/CATL/VDA355-4S1P.json",
+      "reason": "connector[0] pin[0] 'pin' must be a string, got int"
     }
   ]
 }
