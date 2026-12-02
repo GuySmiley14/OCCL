@@ -1,0 +1,78 @@
+{
+    "manufacturer": "CATL",
+    "partName": "VDA355 Battery Module",
+    "partNumber": "4S1P",
+    "categories": [
+        "battery module",
+        "battery"
+    ],
+    "connectors": [
+        {
+            "label": "A",
+            "manufacturer": "IRISO",
+            "partNumber": "IMSA-13065B-2-12A-TR",
+            "pins": [
+                {
+                    "pin": 1,
+                    "function": "NTC2-",
+                    "notes": "NTC 2 Common"
+                },
+                {
+                    "pin": 2,
+                    "function": "V3",
+                    "notes": "Cell 3 Voltage"
+                },
+                {
+                    "pin": 3,
+                    "function": "B+ (V4)",
+                    "notes": "(same as pin 10)"
+                },
+                {
+                    "pin": 4,
+                    "function": "V2",
+                    "notes": "Cell 2 Voltage"
+                },
+                {
+                    "pin": 5,
+                    "function": "NTC1-",
+                    "notes": "NTC 1 Common"
+                },
+                {
+                    "pin": 6,
+                    "function": "B- (V0)",
+                    "notes": "(same as pin 12)"
+                },
+                {
+                    "pin": 7,
+                    "function": "V1",
+                    "notes": "Cell 1 Voltage"
+                },
+                {
+                    "pin": 8,
+                    "function": "NTC2+",
+                    "notes": "NTC 2 Signal"
+                },
+                {
+                    "pin": 9,
+                    "function": "NC",
+                    "notes": "No Connection"
+                },
+                {
+                    "pin": 10,
+                    "function": "V4",
+                    "notes": "Cell 4 Voltage"
+                },
+                {
+                    "pin": 11,
+                    "function": "NTC1+",
+                    "notes": "NTC 2 Signal"
+                },
+                {
+                    "pin": 12,
+                    "function": "V0",
+                    "notes": "Cell 0 (B-)"
+                }
+            ]
+        }
+    ]
+}
