@@ -7,7 +7,7 @@
     ],
     "connectors": [
         {
-            "label": "A",
+            "label": "Connector A",
             "manufacturer": "TE",
             "partNumber": "6437288-1",
             "pins": [
@@ -184,7 +184,7 @@
             ]
         },
         {
-            "label": "B",
+            "label": "Connector B",
             "manufacturer": "TE",
             "partNumber": "9-6437287-8",
             "pins": [
@@ -321,7 +321,7 @@
             ]
         },
         {
-            "label": "C",
+            "label": "Connector C",
             "manufacturer": "TE",
             "partNumber": "6437288-2",
             "pins": [

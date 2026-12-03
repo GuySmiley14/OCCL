@@ -8,7 +8,7 @@
     ],
     "connectors": [
         {
-            "label": "A",
+            "label": "Connector A",
             "manufacturer": "IRISO",
             "partNumber": "IMSA-13065B-2-12A-TR",
             "pins": [

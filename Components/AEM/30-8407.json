@@ -7,7 +7,7 @@
     ],
     "connectors": [
         {
-            "label": "A",
+            "label": "Connector A",
             "manufacturer": "TE",
             "partNumber": "DTM15-12PA",
             "pins": [

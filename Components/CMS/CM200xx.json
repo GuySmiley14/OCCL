@@ -7,7 +7,7 @@
     ],
     "connectors": [
         {
-            "label": "A",
+            "label": "Connector A",
             "manufacturer": "Molex",
             "partNumber": "5007620481",
             "pins": [

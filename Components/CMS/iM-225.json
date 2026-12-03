@@ -7,7 +7,7 @@
     ],
     "connectors": [
         {
-            "label": "A",
+            "label": "Connector A",
             "manufacturer": "TE",
             "partNumber": "1-1564526-1",
             "pins": [
@@ -104,7 +104,7 @@
             ]
         },
         {
-            "label": "B",
+            "label": "Connector B",
             "manufacturer": "ACDelco",
             "partNumber": "PT1825",
             "pins": [
@@ -121,7 +121,7 @@
             ]
         },
         {
-            "label": "C",
+            "label": "Connector C",
             "manufacturer": "Aptiv",
             "partNumber": "15477863",
             "pins": [
