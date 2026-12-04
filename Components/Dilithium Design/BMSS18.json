@@ -1,0 +1,262 @@
+{
+    "manufacturer": "Dilithium Design",
+    "partName": "18 Cell Satelite",
+    "partNumber": "BMSS18",
+    "categories": [
+        "BMS"
+    ],
+    "connectors": [
+        {
+            "label": "Cell Harness Connector",
+            "manufacturer": "Molex",
+            "partNumber": "0430452011",
+            "pinCount": 20,
+            "pins": [
+                {
+                    "pin": "1",
+                    "function": "V18",
+                    "notes": "Cell 18 Voltage"
+                },
+                {
+                    "pin": "2",
+                    "function": "V16",
+                    "notes": "Cell 16 Voltage"
+                },
+                {
+                    "pin": "3",
+                    "function": "V14",
+                    "notes": "Cell 14 Voltage"
+                },
+                {
+                    "pin": "4",
+                    "function": "V12",
+                    "notes": "Cell 12 Voltage"
+                },
+                {
+                    "pin": "5",
+                    "function": "V10",
+                    "notes": "Cell 10 Voltage"
+                },
+                {
+                    "pin": "6",
+                    "function": "V8",
+                    "notes": "Cell 8 Voltage"
+                },
+                {
+                    "pin": "7",
+                    "function": "V6",
+                    "notes": "Cell 6 Voltage"
+                },
+                {
+                    "pin": "8",
+                    "function": "V4",
+                    "notes": "Cell 4 Voltage"
+                },
+                {
+                    "pin": "9",
+                    "function": "V2",
+                    "notes": "Cell 2 Voltage"
+                },
+                {
+                    "pin": "10",
+                    "function": "V0",
+                    "notes": "Cell 0 (B-)"
+                },
+                {
+                    "pin": "11",
+                    "function": "V17",
+                    "notes": "Cell 17 Voltage"
+                },
+                {
+                    "pin": "12",
+                    "function": "V15",
+                    "notes": "Cell 15 Voltage"
+                },
+                {
+                    "pin": "13",
+                    "function": "V13",
+                    "notes": "Cell 13 Voltage"
+                },
+                {
+                    "pin": "14",
+                    "function": "V11",
+                    "notes": "Cell 11 Voltage"
+                },
+                {
+                    "pin": "15",
+                    "function": "V9",
+                    "notes": "Cell 9 Voltage"
+                },
+                {
+                    "pin": "16",
+                    "function": "V7",
+                    "notes": "Cell 7 Voltage"
+                },
+                {
+                    "pin": "17",
+                    "function": "V5",
+                    "notes": "Cell 5 Voltage"
+                },
+                {
+                    "pin": "18",
+                    "function": "V3",
+                    "notes": "Cell 3 Voltage"
+                },
+                {
+                    "pin": "19",
+                    "function": "V1",
+                    "notes": "Cell 1 Voltage"
+                },
+                {
+                    "pin": "20",
+                    "function": "NC",
+                    "notes": "No Connection"
+                }
+            ]
+        },
+        {
+            "label": "System Connector",
+            "manufacturer": "Harting",
+            "partNumber": "14110413002XXX",
+            "pinCount": 4,
+            "pins": [
+                {
+                    "pin": "1",
+                    "function": "IPO",
+                    "notes": "isoSPI Plus Output"
+                },
+                {
+                    "pin": "2",
+                    "function": "IMO",
+                    "notes": "isoSPI Minus Output"
+                },
+                {
+                    "pin": "3",
+                    "function": "IPI",
+                    "notes": "isoSPI Plus Input"
+                },
+                {
+                    "pin": "4",
+                    "function": "IMI",
+                    "notes": "isoSPI Minus Input"
+                }
+            ]
+        },
+        {
+            "label": "Thermistor Connector A",
+            "manufacturer": "Molex",
+            "partNumber": "878331031",
+            "pinCount": 10,
+            "pins": [
+                {
+                    "pin": "1",
+                    "function": "T1",
+                    "notes": "Thermistor 1"
+                },
+                {
+                    "pin": "2",
+                    "function": "T1",
+                    "notes": "Thermistor 1"
+                },
+                {
+                    "pin": "3",
+                    "function": "T2",
+                    "notes": "Thermistor 2"
+                },
+                {
+                    "pin": "4",
+                    "function": "T2",
+                    "notes": "Thermistor 2"
+                },
+                {
+                    "pin": "5",
+                    "function": "T3",
+                    "notes": "Thermistor 3"
+                },
+                {
+                    "pin": "6",
+                    "function": "T3",
+                    "notes": "Thermistor 3"
+                },
+                {
+                    "pin": "7",
+                    "function": "T4",
+                    "notes": "Thermistor 4"
+                },
+                {
+                    "pin": "8",
+                    "function": "T4",
+                    "notes": "Thermistor 4"
+                },
+                {
+                    "pin": "9",
+                    "function": "T5",
+                    "notes": "Thermistor 5"
+                },
+                {
+                    "pin": "10",
+                    "function": "T5",
+                    "notes": "Thermistor 5"
+                }
+            ]
+        },
+        {
+            "label": "Thermistor Connector B",
+            "manufacturer": "Molex",
+            "partNumber": "878331031",
+            "pinCount": 10,
+            "pins": [
+                {
+                    "pin": "1",
+                    "function": "T6",
+                    "notes": "Thermistor 1"
+                },
+                {
+                    "pin": "2",
+                    "function": "T6",
+                    "notes": "Thermistor 1"
+                },
+                {
+                    "pin": "3",
+                    "function": "T7",
+                    "notes": "Thermistor 1"
+                },
+                {
+                    "pin": "4",
+                    "function": "T7",
+                    "notes": "Thermistor 1"
+                },
+                {
+                    "pin": "5",
+                    "function": "T8",
+                    "notes": "Thermistor 1"
+                },
+                {
+                    "pin": "6",
+                    "function": "T8",
+                    "notes": "Thermistor 1"
+                },
+                {
+                    "pin": "7",
+                    "function": "T9",
+                    "notes": "Thermistor 1"
+                },
+                {
+                    "pin": "8",
+                    "function": "T9",
+                    "notes": "Thermistor 1"
+                },
+                {
+                    "pin": "9",
+                    "function": "NC",
+                    "notes": "No Connection"
+                },
+                {
+                    "pin": "10",
+                    "function": "NC",
+                    "notes": "No Connection"
+                }
+            ]
+        }
+    ]
+}
