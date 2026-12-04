@@ -18,22 +18,39 @@
       "path": "Components/CATL/VDA355-4S1P.json"
     },
     {
-      "manufacturer": "CMS",
+      "manufacturer": "Cascadia Motion Systems",
       "partNumber": "CM200xx",
-      "path": "Components/CMS/CM200xx.json"
+      "path": "Components/Cascadia Motion Systems/CM200xx.json"
     },
     {
-      "manufacturer": "CMS",
+      "manufacturer": "Cascadia Motion Systems",
       "partNumber": "iM-225",
-      "path": "Components/CMS/iM-225.json"
+      "path": "Components/Cascadia Motion Systems/iM-225.json"
     },
     {
-      "manufacturer": "HPT",
+      "manufacturer": "Dilithium Design",
+      "partNumber": "BMSS18",
+      "path": "Components/Dilithium Design/BMSS18.json"
+    },
+    {
+      "manufacturer": "HP Tuners",
       "partNumber": "COR-EV-000",
-      "path": "Components/HPT/COR-EV-000.json"
+      "path": "Components/HP Tuners/COR-EV-000.json"
     }
   ],
   "connectors": [
+    {
+      "manufacturer": "Harting",
+      "partNumber": "14110213002XXX",
+      "svg": "Connectors/Harting/14110213002XXX.svg",
+      "json": null
+    },
+    {
+      "manufacturer": "Harting",
+      "partNumber": "14110413002XXX",
+      "svg": "Connectors/Harting/14110413002XXX.svg",
+      "json": null
+    },
     {
       "manufacturer": "IRISO",
       "partNumber": "IMSA-13065B-2-12A-TR",
@@ -42,8 +59,20 @@
     },
     {
       "manufacturer": "Molex",
+      "partNumber": "0430452011",
+      "svg": "Connectors/Molex/0430452011.svg",
+      "json": null
+    },
+    {
+      "manufacturer": "Molex",
       "partNumber": "5007620481",
       "svg": "Connectors/Molex/5007620481.svg",
+      "json": null
+    },
+    {
+      "manufacturer": "Molex",
+      "partNumber": "878331031",
+      "svg": "Connectors/Molex/878331031.svg",
       "json": null
     },
     {
