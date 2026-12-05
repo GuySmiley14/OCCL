@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <svg
-   viewBox="0 0 56.110175 18.519699"
-   width="56.110176"
+   viewBox="0 0 55.609447 18.519699"
+   width="55.609447"
    height="18.519699"
    version="1.1"
    id="svg12"
@@ -20,15 +20,15 @@
      inkscape:pageopacity="0.0"
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
-     inkscape:zoom="10.484958"
-     inkscape:cx="25.751177"
-     inkscape:cy="7.1054173"
+     inkscape:zoom="23.669193"
+     inkscape:cx="30.56716"
+     inkscape:cy="5.555745"
      inkscape:window-width="1920"
      inkscape:window-height="1009"
      inkscape:window-x="3832"
      inkscape:window-y="-8"
      inkscape:window-maximized="1"
-     inkscape:current-layer="g12" />
+     inkscape:current-layer="layer1" />
   <desc
      id="desc1">14110413002XXX.dxf - scale = 0.100000, origin = (0.000000, 0.000000), method = manual</desc>
   <defs
@@ -79,29 +79,29 @@
      inkscape:groupmode="layer"
      inkscape:label="0"
      id="g12"
-     transform="translate(4.488458,-1121.4677)">
+     transform="translate(4.613458,-1121.3427)">
     <g
        inkscape:groupmode="layer"
        id="layer1"
        inkscape:label="pins">
       <path
-         d="m 35.157569,1132.9604 v -4.4728 h 4.333056 v 4.4728 z"
-         style="fill:none;stroke:#000000;stroke-width:0.25"
+         d="m 34.55715,1132.877 v -4.4134 h 4.413385 v 4.4134 z"
+         style="fill:none;stroke:#000000;stroke-width:0.5;stroke-dasharray:none"
          id="path12"
          inkscape:label="4" />
       <path
-         d="m 30.319003,1132.9604 h -4.333057 v -4.4728 h 4.333057 z"
-         style="fill:none;stroke:#000000;stroke-width:0.25"
+         d="m 29.922175,1132.8769 h -4.413386 v -4.4133 h 4.413386 z"
+         style="fill:none;stroke:#000000;stroke-width:0.5;stroke-dasharray:none"
          id="path11"
          inkscape:label="3" />
       <path
-         d="m 16.814324,1132.9604 v -4.4728 h 4.333057 v 4.4728 z"
-         style="fill:none;stroke:#000000;stroke-width:0.25"
+         d="m 16.460427,1132.877 v -4.4134 h 4.413385 v 4.4134 z"
+         style="fill:none;stroke:#000000;stroke-width:0.5;stroke-dasharray:none"
          id="path10"
          inkscape:label="2" />
       <path
-         d="M 11.975758,1132.9604 H 7.6427014 v -4.4728 h 4.3330566 z"
-         style="fill:none;stroke:#000000;stroke-width:0.25"
+         d="M 11.82545,1132.8769 H 7.4120643 v -4.4133 H 11.82545 Z"
+         style="fill:none;stroke:#000000;stroke-width:0.5;stroke-dasharray:none"
          id="path9"
          inkscape:label="1" />
     </g>
@@ -111,12 +111,12 @@
        transform="rotate(180,-1.4399967,1122.5193)"
        inkscape:label="shell">
       <path
-         d="m -51.758893,1119.9049 v -11.1799 h 11.554802 27.514867 11.5548019 v 11.1799 h -5.4163112 v 1.1183 a 0.72217928,0.74537341 0 0 1 -0.7221792,0.7494 h -3.9719625 a 0.72217928,0.74537341 0 0 1 -0.72217,-0.7494 v -1.1183 h -0.722179 -27.514867 -0.722179 v 1.1183 a 0.72217928,0.74537341 0 0 1 -0.72217,0.7494 h -3.971962 a 0.72217928,0.74537341 0 0 1 -0.72218,-0.7494 v -1.1183 z"
-         style="fill:none;stroke:#000000;stroke-width:0.25"
+         d="m -51.043349,1119.9534 v -11.027 h 11.399512 27.145085 11.3995126 v 11.027 h -5.3435194 v 1.103 a 0.71247365,0.73517321 0 0 1 -0.7124735,0.7391 h -3.9185817 a 0.71247365,0.73517321 0 0 1 -0.712465,-0.7391 v -1.103 h -0.712473 -27.145085 -0.712473 v 1.103 a 0.71247365,0.73517321 0 0 1 -0.712464,0.7391 h -3.918582 a 0.71247365,0.73517321 0 0 1 -0.712474,-0.7391 v -1.103 z"
+         style="fill:none;stroke:#000000;stroke-width:0.5;stroke-dasharray:none"
          id="path6" />
       <path
-         d="m 1.4834646,1114.315 v 8.0127 a 1.0832641,1.1180552 0 0 1 -1.08326412,1.1182 H -52.574087 a 1.0832641,1.1180552 0 0 1 -1.064816,-0.917 43.330499,44.722139 0 0 1 0,-16.4356 1.0832641,1.1180552 0 0 1 1.064816,-0.9171 h 52.25485969 a 1.0832641,1.1180552 0 0 1 1.0648158,0.9171 43.330499,44.722139 0 0 1 0.73787611,8.2177 z"
-         style="fill:none;stroke:#000000;stroke-width:0.25"
+         d="m 1.4834646,1114.44 v 7.903 a 1.0687057,1.102755 0 0 1 -1.06870574,1.1029 H -51.847588 a 1.0687057,1.102755 0 0 1 -1.050505,-0.9045 42.748164,44.110131 0 0 1 0,-16.2106 1.0687057,1.102755 0 0 1 1.050505,-0.9046 h 51.55258772 a 1.0687057,1.102755 0 0 1 1.05050535,0.9046 42.748164,44.110131 0 0 1 0.72795953,8.1052 z"
+         style="fill:none;stroke:#000000;stroke-width:0.5;stroke-dasharray:none"
          id="path7" />
     </g>
   </g>
