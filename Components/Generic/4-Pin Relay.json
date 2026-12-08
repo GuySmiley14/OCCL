@@ -1,6 +1,6 @@
 {
     "manufacturer": "Generic",
-    "partName": "4-pin Relay",
+    "partName": "4-Pin Relay",
     "partNumber": "N/A",
     "categories": [
         "relay"
@@ -9,7 +9,7 @@
         {
             "label": "Connector A",
             "manufacturer": "Generic",
-            "partNumber": "4-pin Relay",
+            "partNumber": "4-Pin Relay",
             "pinCount": 4,
             "pins": [
                 {

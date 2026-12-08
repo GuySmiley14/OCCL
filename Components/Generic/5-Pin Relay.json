@@ -1,6 +1,6 @@
 {
     "manufacturer": "Generic",
-    "partName": "5-pin Relay",
+    "partName": "5-Pin Relay",
     "partNumber": "N/A",
     "categories": [
         "relay"
@@ -9,7 +9,7 @@
         {
             "label": "Connector A",
             "manufacturer": "Generic",
-            "partNumber": "5-pin Relay",
+            "partNumber": "5-Pin Relay",
             "pinCount": 5,
             "pins": [
                 {
