@@ -9,7 +9,7 @@
         {
             "label": "Connector A",
             "manufacturer": "Generic",
-            "partNumber": "N/A",
+            "partNumber": "4-pin Relay",
             "pinCount": 4,
             "pins": [
                 {
