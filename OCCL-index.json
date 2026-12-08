@@ -51,14 +51,14 @@
   "connectors": [
     {
       "manufacturer": "Generic",
-      "partNumber": "4-pin relay",
-      "svg": "Connectors/Generic/4-pin relay.svg",
+      "partNumber": "4-Pin Relay",
+      "svg": "Connectors/Generic/4-Pin Relay.svg",
       "json": null
     },
     {
       "manufacturer": "Generic",
-      "partNumber": "5-pin relay",
-      "svg": "Connectors/Generic/5-pin relay.svg",
+      "partNumber": "5-Pin Relay",
+      "svg": "Connectors/Generic/5-Pin Relay.svg",
       "json": null
     },
     {
