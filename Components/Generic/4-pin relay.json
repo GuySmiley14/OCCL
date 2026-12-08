@@ -1,0 +1,38 @@
+{
+    "manufacturer": "Generic",
+    "partName": "4-pin Relay",
+    "partNumber": "N/A",
+    "categories": [
+        "relay"
+    ],
+    "connectors": [
+        {
+            "label": "Connector A",
+            "manufacturer": "Generic",
+            "partNumber": "N/A",
+            "pinCount": 4,
+            "pins": [
+                {
+                    "pin": "Common (30)",
+                    "function": "Common (30)",
+                    "notes": "Common connection to NO terminal"
+                },
+                {
+                    "pin": "Coil (85)",
+                    "function": "Coil (85)",
+                    "notes": "Coil"
+                },
+                {
+                    "pin": "Coil (86)",
+                    "function": "Coil (86)",
+                    "notes": "Coil"
+                },
+                {
+                    "pin": "NO (87)",
+                    "function": "NO (87)",
+                    "notes": "Normally Open (NO)"
+                }
+            ]
+        }
+    ]
+}

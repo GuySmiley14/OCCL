@@ -1,0 +1,43 @@
+{
+    "manufacturer": "Generic",
+    "partName": "5-pin Relay",
+    "partNumber": "N/A",
+    "categories": [
+        "relay"
+    ],
+    "connectors": [
+        {
+            "label": "Connector A",
+            "manufacturer": "Generic",
+            "partNumber": "N/A",
+            "pinCount": 5,
+            "pins": [
+                {
+                    "pin": "Common (30)",
+                    "function": "Common (30)",
+                    "notes": "Common connection to NO & NC terminals"
+                },
+                {
+                    "pin": "Coil (85)",
+                    "function": "Coil (85)",
+                    "notes": "Coil"
+                },
+                {
+                    "pin": "Coil (86)",
+                    "function": "Coil (86)",
+                    "notes": "Coil"
+                },
+                {
+                    "pin": "NO (87)",
+                    "function": "NO (87)",
+                    "notes": "Normally Open (NO)"
+                },
+                {
+                    "pin": "NC (87a)",
+                    "function": "NC (87a)",
+                    "notes": "Normally Closed (NC)"
+                }
+            ]
+        }
+    ]
+}
