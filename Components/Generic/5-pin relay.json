@@ -13,28 +13,28 @@
             "pinCount": 5,
             "pins": [
                 {
-                    "pin": "Common (30)",
-                    "function": "Common (30)",
+                    "pin": "30",
+                    "function": "Common",
                     "notes": "Common connection to NO & NC terminals"
                 },
                 {
-                    "pin": "Coil (85)",
-                    "function": "Coil (85)",
+                    "pin": "85",
+                    "function": "Coil",
                     "notes": "Coil"
                 },
                 {
-                    "pin": "Coil (86)",
-                    "function": "Coil (86)",
+                    "pin": "86",
+                    "function": "Coil",
                     "notes": "Coil"
                 },
                 {
-                    "pin": "NO (87)",
-                    "function": "NO (87)",
+                    "pin": "87",
+                    "function": "NO",
                     "notes": "Normally Open (NO)"
                 },
                 {
-                    "pin": "NC (87a)",
-                    "function": "NC (87a)",
+                    "pin": "87a",
+                    "function": "NC",
                     "notes": "Normally Closed (NC)"
                 }
             ]

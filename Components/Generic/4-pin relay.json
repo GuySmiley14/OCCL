@@ -13,23 +13,23 @@
             "pinCount": 4,
             "pins": [
                 {
-                    "pin": "Common (30)",
-                    "function": "Common (30)",
+                    "pin": "30",
+                    "function": "Common",
                     "notes": "Common connection to NO terminal"
                 },
                 {
-                    "pin": "Coil (85)",
-                    "function": "Coil (85)",
+                    "pin": "85",
+                    "function": "Coil",
                     "notes": "Coil"
                 },
                 {
-                    "pin": "Coil (86)",
-                    "function": "Coil (86)",
+                    "pin": "86",
+                    "function": "Coil",
                     "notes": "Coil"
                 },
                 {
-                    "pin": "NO (87)",
-                    "function": "NO (87)",
+                    "pin": "87",
+                    "function": "NO",
                     "notes": "Normally Open (NO)"
                 }
             ]
