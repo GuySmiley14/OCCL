@@ -34,13 +34,13 @@
     },
     {
       "manufacturer": "Generic",
-      "partNumber": "4-pin relay",
-      "path": "Components/Generic/4-pin relay.json"
+      "partNumber": "4-Pin Relay",
+      "path": "Components/Generic/4-Pin Relay.json"
     },
     {
       "manufacturer": "Generic",
-      "partNumber": "5-pin relay",
-      "path": "Components/Generic/5-pin relay.json"
+      "partNumber": "5-Pin Relay",
+      "path": "Components/Generic/5-Pin Relay.json"
     },
     {
       "manufacturer": "HP Tuners",
