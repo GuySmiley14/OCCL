@@ -33,6 +33,11 @@
       "path": "Components/Dilithium Design/BMSS18.json"
     },
     {
+      "manufacturer": "Dilithium Design",
+      "partNumber": "MCU",
+      "path": "Components/Dilithium Design/MCU.json"
+    },
+    {
       "manufacturer": "Generic",
       "partNumber": "4-Pin Relay",
       "path": "Components/Generic/4-Pin Relay.json"
@@ -63,14 +68,32 @@
     },
     {
       "manufacturer": "Harting",
-      "partNumber": "14110213002XXX",
-      "svg": "Connectors/Harting/14110213002XXX.svg",
+      "partNumber": "14110213002000",
+      "svg": "Connectors/Harting/14110213002000.svg",
       "json": null
     },
     {
       "manufacturer": "Harting",
-      "partNumber": "14110413002XXX",
-      "svg": "Connectors/Harting/14110413002XXX.svg",
+      "partNumber": "14110413002000",
+      "svg": "Connectors/Harting/14110413002000.svg",
+      "json": null
+    },
+    {
+      "manufacturer": "Harting",
+      "partNumber": "14110513002000",
+      "svg": "Connectors/Harting/14110513002000.svg",
+      "json": null
+    },
+    {
+      "manufacturer": "Harting",
+      "partNumber": "14110813002000",
+      "svg": "Connectors/Harting/14110813002000.svg",
+      "json": null
+    },
+    {
+      "manufacturer": "Harting",
+      "partNumber": "14111013002000",
+      "svg": "Connectors/Harting/14111013002000.svg",
       "json": null
     },
     {
