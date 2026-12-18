@@ -1,6 +1,6 @@
 {
     "manufacturer": "Dilithium Design",
-    "partName": "18 Cell Satelite",
+    "partName": "18 Cell Satellite",
     "partNumber": "BMSS18",
     "categories": [
         "BMS"
@@ -117,7 +117,7 @@
         {
             "label": "System Connector",
             "manufacturer": "Harting",
-            "partNumber": "14110413002XXX",
+            "partNumber": "14110413002000",
             "pinCount": 4,
             "pins": [
                 {

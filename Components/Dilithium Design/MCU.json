@@ -1,0 +1,177 @@
+{
+    "manufacturer": "Dilithium Design",
+    "partName": "Master Control Unit",
+    "partNumber": "MCU",
+    "categories": [
+        "BMS"
+    ],
+    "connectors": [
+        {
+            "label": "Connector A",
+            "manufacturer": "Harting",
+            "partNumber": "14111013002000",
+            "pinCount": 10,
+            "pins": [
+                {
+                    "pin": "1",
+                    "function": "GND",
+                    "notes": "12V Ground"
+                },
+                {
+                    "pin": "2",
+                    "function": "12V",
+                    "notes": "Constant 12V Power"
+                },
+                {
+                    "pin": "3",
+                    "function": "KSI",
+                    "notes": "Key Switch Input (Switched 12V Power)"
+                },
+                {
+                    "pin": "4",
+                    "function": "CAN1_L",
+                    "notes": "CAN 1 Low"
+                },
+                {
+                    "pin": "5",
+                    "function": "CAN1_H",
+                    "notes": "CAN 1 High"
+                },
+                {
+                    "pin": "6",
+                    "function": "IPO_A",
+                    "notes": "IsoSPI A Plus Out"
+                },
+                {
+                    "pin": "7",
+                    "function": "IMO_A",
+                    "notes": "IsoSPI A Minus Out"
+                },
+                {
+                    "pin": "8",
+                    "function": "IPO_B",
+                    "notes": "IsoSPI B Plus Out"
+                },
+                {
+                    "pin": "9",
+                    "function": "IMO_B",
+                    "notes": "IsoSPI B Minus Out"
+                },
+                {
+                    "pin": "10",
+                    "function": "GND",
+                    "notes": "12V Ground"
+                }
+            ]
+        },
+        {
+            "label": "Connector B",
+            "manufacturer": "Harting",
+            "partNumber": "14110413002000",
+            "pinCount": 4,
+            "pins": [
+                {
+                    "pin": "1",
+                    "function": "+5V",
+                    "notes": "5V Power (Output)"
+                },
+                {
+                    "pin": "2",
+                    "function": "IN1",
+                    "notes": "Input 1 (0-5V)"
+                },
+                {
+                    "pin": "3",
+                    "function": "IN2",
+                    "notes": "Input 2 (0-5V)"
+                },
+                {
+                    "pin": "4",
+                    "function": "GND",
+                    "notes": "12V Ground"
+                }
+            ]
+        },
+        {
+            "label": "Connector C",
+            "manufacturer": "Harting",
+            "partNumber": "14110513002000",
+            "pinCount": 5,
+            "pins": [
+                {
+                    "pin": "1",
+                    "function": "IN3",
+                    "notes": "Input 3 (0-5V)"
+                },
+                {
+                    "pin": "2",
+                    "function": "IN4",
+                    "notes": "Input 4 (0-5V)"
+                },
+                {
+                    "pin": "3",
+                    "function": "IN5",
+                    "notes": "Input 5 (0-5V)"
+                },
+                {
+                    "pin": "4",
+                    "function": "PROXIMITY",
+                    "notes": "J1772 Proximity Signal"
+                },
+                {
+                    "pin": "5",
+                    "function": "PILOT",
+                    "notes": "J1772 Pilot Signal"
+                }
+            ]
+        },
+        {
+            "label": "Connector D",
+            "manufacturer": "Harting",
+            "partNumber": "14110813002000",
+            "pinCount": 8,
+            "pins": [
+                {
+                    "pin": "1",
+                    "function": "OUT1",
+                    "notes": "Output 1 (200mA Max, PWM)"
+                },
+                {
+                    "pin": "2",
+                    "function": "OUT2",
+                    "notes": "Output 2 (200mA Max, PWM)"
+                },
+                {
+                    "pin": "3",
+                    "function": "OUT3",
+                    "notes": "Output 3 (200mA Max, PWM)"
+                },
+                {
+                    "pin": "4",
+                    "function": "OUT4",
+                    "notes": "Output 4 (200mA Max)"
+                },
+                {
+                    "pin": "5",
+                    "function": "OUT5_12V",
+                    "notes": "12V Power for OUT5 (Input)"
+                },
+                {
+                    "pin": "6",
+                    "function": "OUT5",
+                    "notes": "Output 5 (1.5A Max)"
+                },
+                {
+                    "pin": "7",
+                    "function": "CAN2_L",
+                    "notes": "CAN 2 Low"
+                },
+                {
+                    "pin": "8",
+                    "function": "CAN2_H",
+                    "notes": "CAN 2 High"
+                }
+            ]
+        }
+    ]
+}
